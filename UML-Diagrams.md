@@ -18,5 +18,19 @@
      payment provider.
   4. After the payment is confirmed, the customer must be provided with the order status and the application must update
      the database.
-
+# Flow Diagram
+  This is almost the same as the Sequence Diagram.
+# ER Diagram
+  The ER Diagram consists of 5 main classes -
+  ### 1. Login
+      This class consists of details of a customer's login credentials.
+  ### 2. Order and Order-Line
+      These classes contains all the information of the orders placed by the customer.
+  ### 3. Products
+      This class contains details of all the details of a product such as product ID, Title, Description etc.
+  ### 4. Delivery Agency
+      This class contains the details of the various retailers for the products.
+  ### 5. Payment Info
+      This class contains all the information of a customers payment credentials.
+       
    
