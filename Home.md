@@ -1,5 +1,5 @@
 # Online Shopping Application
-Online shopping is a form of electronic commerce which allows consumers to directly buy goods or services from a seller over the Internet using a web browser. Consumers find a product of interest by visiting the website of the retailer directly or by searching among alternative vendors using a shopping search engine, which displays the same product's availability and pricing at different e-retailers.
+Online shopping is a form of electronic commerce which allows consumers to directly buy goods or services from a seller over the Internet using a web browser. Consumers find a product of interest by visiting the website of the retailer directly or by searching among alternative vendors using a shopping search engine, which shows the same product's availability and pricing at different e-retailers.
 # Existing Features
   Some of the features existing in the modern Online Shopping Applications are-
 * ## Searching of Products.
